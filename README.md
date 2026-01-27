@@ -1,95 +1,114 @@
-Chefia – App de Receitas
+# Chefia 🍳👩‍🍳  
+**Aplicação Web de Receitas**
 
-Chefia é uma aplicação web de receitas feita com React e Tailwind CSS, consumindo a API pública TheMealDB. 
-O app permite buscar receitas, ver detalhes, ingredientes e modo de preparo de forma simples e responsiva.
+Chefia é uma **aplicação web de receitas** desenvolvida com **React** e **Tailwind CSS**, que consome a API pública **TheMealDB**.  
+O app permite buscar receitas, visualizar detalhes completos e navegar por uma interface **moderna, responsiva e intuitiva**.
 
-Funcionalidades:
+---
 
-Buscar receitas por nome ou ingrediente.
+## 🧠 Contexto do Projeto
 
-Listar receitas em cards responsivos.
+Encontrar receitas de forma rápida e organizada nem sempre é simples, especialmente quando a interface não é clara ou responsiva.
 
-Visualizar detalhes de cada receita:
+O **Chefia** foi desenvolvido para oferecer uma **experiência simples e agradável**, focando em **usabilidade**, **componentização** e **consumo eficiente de APIs**.
 
-Imagem
+---
 
-Ingredientes
+## 💡 Solução Proposta
 
-Modo de preparo
+A aplicação permite que o usuário:
 
-Tratamento de loading e nenhum resultado encontrado.
+- Busque receitas por **nome** ou **ingrediente**
+- Visualize receitas em **cards responsivos**
+- Acesse **detalhes completos** de cada receita
+- Navegue entre páginas de forma fluida
 
-Interface moderna, responsiva e componentizada com Tailwind CSS.
+Tudo isso com uma interface moderna construída com **Tailwind CSS**.
 
-Tecnologias Utilizadas:
+---
 
-React – biblioteca de interface.
+## 🚀 Funcionalidades
 
-Tailwind CSS – estilização rápida e responsiva.
+- 🔍 Busca de receitas por nome ou ingrediente
+- 🧾 Listagem de receitas em cards responsivos
+- 📖 Visualização de detalhes da receita:
+  - Imagem
+  - Ingredientes
+  - Modo de preparo
+- ⏳ Tratamento de loading
+- 🚫 Feedback visual quando nenhum resultado é encontrado
+- 📱 Layout responsivo (desktop e mobile)
 
-JavaScript (ES6+) – lógica e gerenciamento de estado.
+---
 
-TheMealDB API – API pública de receitas.
+## 🛠️ Tecnologias Utilizadas
 
-React Router – navegação entre lista e detalhes.
+### Front-end
+- **React**
+- **JavaScript (ES6+)**
+- **Tailwind CSS**
 
-Estrutura do Projeto: 
+### Integrações
+- **TheMealDB API** – API pública de receitas
+- **React Router** – navegação entre páginas
+
+---
+
+## 📂 Estrutura do Projeto
+
 chefia/
-│
-├─ src/
-│   ├─ components/   # Header, SearchBar, RecipeCard
-│   ├─ pages/        # Home.jsx, RecipeDetails.jsx
-│   ├─ services/     # mealApi.js, translateAI.js
-│   ├─ App.jsx
-│   └─ index.jsx
-│
-├─ public/
-├─ package.json
-└─ tailwind.config.js
+├── src/
+│ ├── components/ # Header, SearchBar, RecipeCard
+│ ├── pages/ # Home.jsx, RecipeDetails.jsx
+│ ├── services/ # mealApi.js
+│ ├── App.jsx
+│ └── index.jsx
+├── public/
+├── package.json
+└── tailwind.config.js
 
-Como Rodar Localmente:
 
-Clone o repositório:
+---
 
+## ▶️ Como Rodar o Projeto Localmente
+
+### 1️⃣ Clonar o repositório
+```bash
 git clone https://github.com/MillyLeals/chefia.git
 cd chefia
-
-Instale as dependências:
-
+2️⃣ Instalar as dependências
 npm install
-
-Rode o projeto:
-
+3️⃣ Executar o projeto
 npm run dev
-
-Abra no navegador:
-
+4️⃣ Acessar no navegador
 http://localhost:5173
+🎨 Layout e UX
+Interface clean e moderna
 
-Layout e UX
+Totalmente responsiva
 
-Interface clean e moderna, otimizada para desktop e mobile.
+Feedback visual durante carregamento
 
-Feedback visual durante loading e quando nenhum resultado é encontrado.
+Mensagem clara quando não há resultados
 
-Cards de receitas e detalhes componentizados e estilizados com Tailwind CSS.
+Componentes reutilizáveis e bem organizados
 
-Aprendizados
+📚 Aprendizados
+Consumo de API pública com tratamento de erros
 
-Consumo de API pública e tratamento de erros.
+Gerenciamento de estado com React Hooks (useState, useEffect)
 
-Gerenciamento de estado com React (useState e useEffect).
+Navegação entre páginas com React Router
 
-Componentização para código limpo e reutilizável.
+Componentização para código limpo e escalável
 
-UI/UX responsiva com Tailwind CSS.
+Criação de UI responsiva com Tailwind CSS
 
-Link da API
 
-TheMealDB
- – API gratuita de receitas.
+👩‍💻 Desenvolvido por
+Andreza Leal
+Formada em Sistemas de Informação
+Foco em Desenvolvimento de Software e Inteligência Artificial
 
-Badges de Tecnologias
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+Tecnologias:
+React • JavaScript • Tailwind CSS • Consumo de APIs
